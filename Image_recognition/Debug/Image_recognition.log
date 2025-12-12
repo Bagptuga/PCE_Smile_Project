@@ -1,0 +1,2 @@
+﻿  Smilling.cpp
+C:\Users\berna\source\repos\Smile\Image_recognition\Smilling.cpp(1,10): error C1083: Não é possível abrir arquivo incluir: 'opencv2/objdetect.hpp': No such file or directory

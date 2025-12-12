@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\berna\\source\\repos\\Smile\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9F00FBBA-726C-4F96-AC24-26A0E6A37970}|Image_recognition\\Image_recognition.vcxproj|C:\\Users\\berna\\source\\repos\\Smile\\Image_recognition\\Smilling.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9F00FBBA-726C-4F96-AC24-26A0E6A37970}|Image_recognition\\Image_recognition.vcxproj|solutionrelative:Image_recognition\\Smilling.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Smilling.cpp",
+              "DocumentMoniker": "C:\\Users\\berna\\source\\repos\\Smile\\Image_recognition\\Smilling.cpp",
+              "RelativeDocumentMoniker": "Image_recognition\\Smilling.cpp",
+              "ToolTip": "C:\\Users\\berna\\source\\repos\\Smile\\Image_recognition\\Smilling.cpp",
+              "RelativeToolTip": "Image_recognition\\Smilling.cpp",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-10T19:15:23.605Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
